@@ -197,4 +197,4 @@ This project is developed for educational and social impact purposes.
 
 # 👨‍💻 Developer
 
-**Manoj B M**
+**KRISHNA KANTH URS K M**
